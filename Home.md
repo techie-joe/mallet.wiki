@@ -24,7 +24,7 @@ You're allowed to use the code with conditions only requiring preservation of co
   
 ---
 
-| [View source on GitHub][source] |
+> [View source on GitHub][source]
 
 [website]: //techie-joe.github.io/mallet/ "Techie Joe's Mallet"
 [source]: //github.com/techie-joe/mallet "Techie Joe's Mallet repository"
