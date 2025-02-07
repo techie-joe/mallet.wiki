@@ -1,4 +1,4 @@
-# The wiki for Techie Joe's Mallet
+# Techie Joe's Mallet Wiki Page
 
 **Mallet** is a Jekyll theme for building websites on GitHub. More info about Mallet at [Mallet Website][website].
 
