@@ -1,1 +1,2 @@
-Visit: [techie-joe.github.io](//techie-joe.github.io) | [Wiki](//github.com/techie-joe/techie-joe/wiki) | [Discussions](//github.com/techie-joe/techie-joe/discussions)
+[View source on GitHub][source]
+[source]: //github.com/techie-joe/mallet "Techie Joe's Mallet repository"
