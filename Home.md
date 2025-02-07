@@ -1,10 +1,10 @@
 # Techie Joe's Mallet Wiki Page
 
-**Mallet** is a Jekyll theme for building websites on GitHub. More info about Mallet at [Mallet Website][website].
+**Mallet** is a Jekyll theme for building websites on GitHub. Visit [Mallet Website][website] for more info.
 
 ### Changelogs
 
-- [Changelogs-v0.1.x](https://github.com/techie-joe/mallet/wiki/Changelogs-v0.1)
+- ~~[Changelogs-v0.1.x](https://github.com/techie-joe/mallet/wiki/Changelogs-v0.1)~~
 
 &nbsp;
   
