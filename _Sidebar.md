@@ -1,6 +1,10 @@
 &nbsp;  
 
-[My Wiki](//github.com/techie-joe/techie-joe/wiki) > Mallet
+[My Wiki](//github.com/techie-joe/techie-joe/wiki)
+
+> ---
+
+**Mallet**
 
 &nbsp;  
   
